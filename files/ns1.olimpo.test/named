@@ -1,0 +1,6 @@
+#
+# Resolvconf
+RESOLVCONF=no
+
+# Startup
+OPTIONS="-u bind -4"
